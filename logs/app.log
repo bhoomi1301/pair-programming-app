@@ -1,0 +1,681 @@
+2025-11-26 22:50:28,035 - uvicorn.error - INFO - Started server process [18160]
+2025-11-26 22:50:28,035 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-26 22:50:28,036 - backend.app - INFO - 🚀 Starting application...
+2025-11-26 22:50:28,036 - backend.app - INFO - 🔌 Initializing database...
+2025-11-26 22:50:28,189 - uvicorn.error - INFO - Started server process [27428]
+2025-11-26 22:50:28,190 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-26 22:50:28,191 - backend.app - INFO - 🚀 Starting application...
+2025-11-26 22:50:28,191 - backend.app - INFO - 🔌 Initializing database...
+2025-11-26 22:50:28,300 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-26 22:50:28,302 - backend.app - INFO - ✅ Application startup completed in 0.27 seconds
+2025-11-26 22:50:28,302 - uvicorn.error - INFO - Application startup complete.
+2025-11-26 22:50:28,335 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-26 22:50:28,336 - backend.app - INFO - ✅ Application startup completed in 0.15 seconds
+2025-11-26 22:50:28,336 - uvicorn.error - INFO - Application startup complete.
+2025-11-26 22:50:48,018 - backend.app - INFO - → req_1764177648018440200 GET http://127.0.0.1:8000/docs from 127.0.0.1
+2025-11-26 22:50:48,022 - backend.app - INFO - ← req_1764177648018440200 GET /docs 200 in 1.65ms
+2025-11-26 22:50:48,820 - backend.app - INFO - → req_1764177648820674200 GET http://127.0.0.1:8000/openapi.json from 127.0.0.1
+2025-11-26 22:50:48,839 - backend.app - INFO - ← req_1764177648820674200 GET /openapi.json 200 in 17.43ms
+2025-11-26 23:01:50,403 - uvicorn.error - INFO - Shutting down
+2025-11-26 23:01:50,513 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-26 23:01:50,513 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-26 23:01:50,514 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-26 23:01:50,514 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-26 23:01:50,514 - uvicorn.error - INFO - Finished server process [18160]
+2025-11-27 18:26:20,089 - uvicorn.error - INFO - Started server process [14452]
+2025-11-27 18:26:20,090 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:26:20,091 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:26:20,091 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:26:20,202 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:26:20,202 - backend.app - INFO - ✅ Application startup completed in 0.11 seconds
+2025-11-27 18:26:20,202 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:27:47,029 - backend.app - INFO - → req_1764248267029960500 GET http://127.0.0.1:8000/docs from 127.0.0.1
+2025-11-27 18:27:47,031 - backend.app - INFO - ← req_1764248267029960500 GET /docs 200 in 0.69ms
+2025-11-27 18:27:47,213 - backend.app - INFO - → req_1764248267213381800 GET http://127.0.0.1:8000/openapi.json from 127.0.0.1
+2025-11-27 18:27:47,221 - backend.app - INFO - ← req_1764248267213381800 GET /openapi.json 200 in 7.92ms
+2025-11-27 18:28:20,691 - backend.app - INFO - → req_1764248300691458400 GET http://127.0.0.1:8000/docs from 127.0.0.1
+2025-11-27 18:28:20,693 - backend.app - INFO - ← req_1764248300691458400 GET /docs 200 in 1.37ms
+2025-11-27 18:28:20,810 - backend.app - INFO - → req_1764248300810340200 GET http://127.0.0.1:8000/openapi.json from 127.0.0.1
+2025-11-27 18:28:20,811 - backend.app - INFO - ← req_1764248300810340200 GET /openapi.json 200 in 0.80ms
+2025-11-27 18:31:18,423 - backend.app - INFO - → req_1764248478423651700 POST http://127.0.0.1:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-27 18:31:18,463 - backend.app - INFO - ← req_1764248478423651700 POST /api/v1/rooms/rooms 200 in 16.40ms
+2025-11-27 18:33:36,628 - backend.app - INFO - → req_1764248616628110900 POST http://127.0.0.1:8000/api/v1/autocomplete from 127.0.0.1
+2025-11-27 18:33:36,643 - backend.app - INFO - ← req_1764248616628110900 POST /api/v1/autocomplete 200 in 14.65ms
+2025-11-27 18:34:10,610 - backend.app - ERROR - Database health check failed: '_GeneratorContextManager' object has no attribute 'execute'
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\app.py", line 169, in health_check_db
+    db.execute("SELECT 1")
+    ^^^^^^^^^^
+AttributeError: '_GeneratorContextManager' object has no attribute 'execute'
+2025-11-27 18:34:10,615 - backend.app - WARNING - HTTP 503: Database connection failed
+2025-11-27 18:36:45,846 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:36:45,957 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:36:45,958 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:36:45,958 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:36:45,958 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:36:45,958 - uvicorn.error - INFO - Finished server process [14452]
+2025-11-27 18:36:47,213 - uvicorn.error - INFO - Started server process [6416]
+2025-11-27 18:36:47,213 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:36:47,213 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:36:47,213 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:36:47,320 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:36:47,320 - backend.app - INFO - ✅ Application startup completed in 0.11 seconds
+2025-11-27 18:36:47,321 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:37:00,639 - backend.app - ERROR - Database health check failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\app.py", line 169, in health_check_db
+    db.execute("SELECT 1")
+    ~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2362, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2145, in _execute_internal
+    statement = coercions.expect(roles.StatementRole, statement)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 395, in expect
+    resolved = impl._literal_coercion(
+        element, argname=argname, **kw
+    )
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 621, in _literal_coercion
+    return self._text_coercion(element, argname, **kw)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 614, in _text_coercion
+    return _no_text_coercion(element, argname)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 584, in _no_text_coercion
+    raise exc_cls(
+    ...<7 lines>...
+    ) from err
+sqlalchemy.exc.ArgumentError: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-11-27 18:37:00,687 - backend.database - ERROR - Unexpected error in database session: 503: Database connection failed
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\app.py", line 169, in health_check_db
+    db.execute("SELECT 1")
+    ~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2362, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2145, in _execute_internal
+    statement = coercions.expect(roles.StatementRole, statement)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 395, in expect
+    resolved = impl._literal_coercion(
+        element, argname=argname, **kw
+    )
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 621, in _literal_coercion
+    return self._text_coercion(element, argname, **kw)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 614, in _text_coercion
+    return _no_text_coercion(element, argname)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 584, in _no_text_coercion
+    raise exc_cls(
+    ...<7 lines>...
+    ) from err
+sqlalchemy.exc.ArgumentError: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\database.py", line 123, in get_db
+    yield db
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\concurrency.py", line 27, in contextmanager_in_threadpool
+    yield await run_in_threadpool(cm.__enter__)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\routing.py", line 212, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\backend\app.py", line 177, in health_check_db
+    raise HTTPException(
+    ...<2 lines>...
+    )
+fastapi.exceptions.HTTPException: 503: Database connection failed
+2025-11-27 18:37:00,696 - backend.app - WARNING - HTTP 503: Database connection failed
+2025-11-27 18:37:19,305 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:37:19,417 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:37:19,418 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:37:19,421 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:37:19,421 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:37:19,422 - uvicorn.error - INFO - Finished server process [6416]
+2025-11-27 18:37:22,568 - uvicorn.error - INFO - Started server process [23564]
+2025-11-27 18:37:22,568 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:37:22,569 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:37:22,569 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:37:22,669 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:37:22,669 - backend.app - INFO - ✅ Application startup completed in 0.10 seconds
+2025-11-27 18:37:22,670 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:37:57,654 - backend.app - INFO - → req_1764248877654070700 GET http://127.0.0.1:8000/docs from 127.0.0.1
+2025-11-27 18:37:57,657 - backend.app - INFO - ← req_1764248877654070700 GET /docs 200 in 2.50ms
+2025-11-27 18:37:57,763 - backend.app - INFO - → req_1764248877763310100 GET http://127.0.0.1:8000/openapi.json from 127.0.0.1
+2025-11-27 18:37:57,772 - backend.app - INFO - ← req_1764248877763310100 GET /openapi.json 200 in 8.66ms
+2025-11-27 18:38:08,050 - backend.app - ERROR - Database health check failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\app.py", line 169, in health_check_db
+    db.execute("SELECT 1")
+    ~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2362, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2145, in _execute_internal
+    statement = coercions.expect(roles.StatementRole, statement)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 395, in expect
+    resolved = impl._literal_coercion(
+        element, argname=argname, **kw
+    )
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 621, in _literal_coercion
+    return self._text_coercion(element, argname, **kw)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 614, in _text_coercion
+    return _no_text_coercion(element, argname)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 584, in _no_text_coercion
+    raise exc_cls(
+    ...<7 lines>...
+    ) from err
+sqlalchemy.exc.ArgumentError: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-11-27 18:38:08,058 - backend.database - ERROR - Unexpected error in database session: 503: Database connection failed
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\app.py", line 169, in health_check_db
+    db.execute("SELECT 1")
+    ~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2362, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2145, in _execute_internal
+    statement = coercions.expect(roles.StatementRole, statement)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 395, in expect
+    resolved = impl._literal_coercion(
+        element, argname=argname, **kw
+    )
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 621, in _literal_coercion
+    return self._text_coercion(element, argname, **kw)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 614, in _text_coercion
+    return _no_text_coercion(element, argname)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 584, in _no_text_coercion
+    raise exc_cls(
+    ...<7 lines>...
+    ) from err
+sqlalchemy.exc.ArgumentError: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\backend\database.py", line 123, in get_db
+    yield db
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\concurrency.py", line 27, in contextmanager_in_threadpool
+    yield await run_in_threadpool(cm.__enter__)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\routing.py", line 212, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\backend\app.py", line 177, in health_check_db
+    raise HTTPException(
+    ...<2 lines>...
+    )
+fastapi.exceptions.HTTPException: 503: Database connection failed
+2025-11-27 18:38:08,065 - backend.app - WARNING - HTTP 503: Database connection failed
+2025-11-27 18:41:20,291 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:41:20,400 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:41:20,402 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:41:20,404 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:41:20,404 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:41:20,405 - uvicorn.error - INFO - Finished server process [23564]
+2025-11-27 18:41:21,464 - uvicorn.error - INFO - Started server process [2868]
+2025-11-27 18:41:21,464 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:41:21,465 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:41:21,465 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:41:21,576 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:41:21,576 - backend.app - INFO - ✅ Application startup completed in 0.11 seconds
+2025-11-27 18:41:21,577 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:42:07,382 - backend.app - INFO - → req_1764249127382835100 POST http://127.0.0.1:8000/api/v1/autocomplete from 127.0.0.1
+2025-11-27 18:42:07,390 - backend.app - INFO - ← req_1764249127382835100 POST /api/v1/autocomplete 200 in 7.31ms
+2025-11-27 18:52:42,423 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:52:42,531 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:52:42,531 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:52:42,532 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:52:42,532 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:52:42,532 - uvicorn.error - INFO - Finished server process [2868]
+2025-11-27 18:52:43,514 - uvicorn.error - INFO - Started server process [8616]
+2025-11-27 18:52:43,515 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:52:43,515 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:52:43,515 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:52:43,626 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:52:43,626 - backend.app - INFO - ✅ Application startup completed in 0.11 seconds
+2025-11-27 18:52:43,627 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:53:05,086 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:53:05,194 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:53:05,196 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:53:05,197 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:53:05,198 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:53:05,199 - uvicorn.error - INFO - Finished server process [8616]
+2025-11-27 18:53:06,285 - uvicorn.error - INFO - Started server process [12904]
+2025-11-27 18:53:06,286 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:53:06,286 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:53:06,286 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:53:06,523 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:53:06,524 - backend.app - INFO - ✅ Application startup completed in 0.24 seconds
+2025-11-27 18:53:06,524 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:53:45,447 - backend.app - INFO - → req_1764249825447143900 POST http://127.0.0.1:8000/api/v1/autocomplete from 127.0.0.1
+2025-11-27 18:53:45,455 - backend.app - INFO - ← req_1764249825447143900 POST /api/v1/autocomplete 200 in 7.13ms
+2025-11-27 18:54:39,361 - backend.app - INFO - → req_1764249879361603000 POST http://127.0.0.1:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-27 18:54:39,423 - backend.app - INFO - ← req_1764249879361603000 POST /api/v1/rooms/rooms 200 in 59.68ms
+2025-11-27 18:58:00,543 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:58:00,656 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:58:00,657 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:58:00,658 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:58:00,658 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:58:00,659 - uvicorn.error - INFO - Finished server process [12904]
+2025-11-27 18:58:01,785 - uvicorn.error - INFO - Started server process [14576]
+2025-11-27 18:58:01,785 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:58:01,786 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:58:01,786 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:58:01,908 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:58:01,908 - backend.app - INFO - ✅ Application startup completed in 0.12 seconds
+2025-11-27 18:58:01,909 - uvicorn.error - INFO - Application startup complete.
+2025-11-27 18:58:43,699 - uvicorn.error - INFO - Shutting down
+2025-11-27 18:58:43,809 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-27 18:58:43,810 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-27 18:58:43,811 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-27 18:58:43,812 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-27 18:58:43,812 - uvicorn.error - INFO - Finished server process [14576]
+2025-11-27 18:58:44,753 - uvicorn.error - INFO - Started server process [17324]
+2025-11-27 18:58:44,753 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-27 18:58:44,754 - backend.app - INFO - 🚀 Starting application...
+2025-11-27 18:58:44,754 - backend.app - INFO - 🔌 Initializing database...
+2025-11-27 18:58:44,853 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-27 18:58:44,854 - backend.app - INFO - ✅ Application startup completed in 0.10 seconds
+2025-11-27 18:58:44,854 - uvicorn.error - INFO - Application startup complete.
+2025-11-28 19:45:35,966 - uvicorn.error - INFO - Started server process [28448]
+2025-11-28 19:45:35,967 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-28 19:45:35,968 - backend.app - INFO - 🚀 Starting application...
+2025-11-28 19:45:35,968 - backend.app - INFO - 🔌 Initializing database...
+2025-11-28 19:45:36,109 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-28 19:45:36,109 - backend.app - INFO - ✅ Application startup completed in 0.14 seconds
+2025-11-28 19:45:36,110 - uvicorn.error - INFO - Application startup complete.
+2025-11-28 19:52:31,079 - backend.app - INFO - → req_1764339751079584400 OPTIONS http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 19:52:31,084 - backend.app - INFO - ← req_1764339751079584400 OPTIONS /api/v1/rooms/rooms 200 in 3.50ms
+2025-11-28 19:52:31,088 - backend.app - INFO - → req_1764339751088409600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 19:52:31,121 - backend.app - WARNING - HTTP 500: Failed to create room: 400: Room 0327e065-57b4-4747-ae35-993343537e7a already exists
+2025-11-28 19:52:31,122 - backend.app - INFO - ← req_1764339751088409600 POST /api/v1/rooms/rooms 500 in 33.97ms
+2025-11-28 20:02:01,302 - uvicorn.error - INFO - Shutting down
+2025-11-28 20:02:01,411 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-28 20:02:01,413 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-28 20:02:01,413 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-28 20:02:01,413 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-28 20:02:01,414 - uvicorn.error - INFO - Finished server process [28448]
+2025-11-28 20:02:02,801 - uvicorn.error - INFO - Started server process [35436]
+2025-11-28 20:02:02,801 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-28 20:02:02,802 - backend.app - INFO - 🚀 Starting application...
+2025-11-28 20:02:02,802 - backend.app - INFO - 🔌 Initializing database...
+2025-11-28 20:02:03,059 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-28 20:02:03,060 - backend.app - INFO - ✅ Application startup completed in 0.26 seconds
+2025-11-28 20:02:03,060 - uvicorn.error - INFO - Application startup complete.
+2025-11-28 20:02:05,242 - uvicorn.error - INFO - Shutting down
+2025-11-28 20:02:05,351 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-28 20:02:05,352 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-28 20:02:05,352 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-28 20:02:05,352 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-28 20:02:05,353 - uvicorn.error - INFO - Finished server process [35436]
+2025-11-28 20:02:06,606 - uvicorn.error - INFO - Started server process [31320]
+2025-11-28 20:02:06,606 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-28 20:02:06,607 - backend.app - INFO - 🚀 Starting application...
+2025-11-28 20:02:06,609 - backend.app - INFO - 🔌 Initializing database...
+2025-11-28 20:02:06,766 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-28 20:02:06,766 - backend.app - INFO - ✅ Application startup completed in 0.16 seconds
+2025-11-28 20:02:06,767 - uvicorn.error - INFO - Application startup complete.
+2025-11-28 20:02:47,555 - backend.app - INFO - → req_1764340367555819500 OPTIONS http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:02:47,558 - backend.app - INFO - ← req_1764340367555819500 OPTIONS /api/v1/rooms/rooms 200 in 1.91ms
+2025-11-28 20:02:47,562 - backend.app - INFO - → req_1764340367562850000 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:02:47,636 - backend.app - INFO - ← req_1764340367562850000 POST /api/v1/rooms/rooms 200 in 73.43ms
+2025-11-28 20:02:47,663 - backend.app - INFO - → req_1764340367663527100 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:02:47,683 - backend.app - WARNING - HTTP 400: Room 48531f71-cf94-46c6-b7bc-4f8462483be9 already exists
+2025-11-28 20:02:47,684 - backend.app - INFO - ← req_1764340367663527100 POST /api/v1/rooms/rooms 400 in 7.17ms
+2025-11-28 20:02:47,689 - backend.app - INFO - → req_1764340367689613500 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:02:47,694 - backend.app - WARNING - HTTP 400: Room 48531f71-cf94-46c6-b7bc-4f8462483be9 already exists
+2025-11-28 20:02:47,695 - backend.app - INFO - ← req_1764340367689613500 POST /api/v1/rooms/rooms 400 in 5.65ms
+2025-11-28 20:02:48,028 - uvicorn.error - INFO - 127.0.0.1:60585 - "WebSocket /ws/48531f71-cf94-46c6-b7bc-4f8462483be9" [accepted]
+2025-11-28 20:02:48,030 - backend.ws_manager.manager - ERROR - Error accepting WebSocket connection: Expected ASGI message "websocket.send" or "websocket.close", but got 'websocket.accept'
+2025-11-28 20:02:48,033 - uvicorn.error - INFO - connection open
+2025-11-28 20:02:48,069 - uvicorn.error - ERROR - Exception in ASGI application
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 244, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\base.py", line 101, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\base.py", line 101, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\gzip.py", line 22, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 93, in app
+    await func(session)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "D:\Projects\tredence-assignment\backend\app.py", line 173, in websocket_endpoint
+    await manager.connect(websocket, room_id)
+  File "D:\Projects\tredence-assignment\backend\ws_manager\manager.py", line 64, in connect
+    await websocket.accept()
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\websockets.py", line 109, in accept
+    await self.send({"type": "websocket.accept", "subprotocol": subprotocol, "headers": headers})
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\websockets.py", line 79, in send
+    raise RuntimeError(
+        f'Expected ASGI message "websocket.send" or "websocket.close", but got {message_type!r}'
+    )
+RuntimeError: Expected ASGI message "websocket.send" or "websocket.close", but got 'websocket.accept'
+2025-11-28 20:02:48,091 - uvicorn.error - INFO - connection closed
+2025-11-28 20:03:19,449 - uvicorn.error - INFO - Shutting down
+2025-11-28 20:03:19,559 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-28 20:03:19,560 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-28 20:03:19,561 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-28 20:03:19,561 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-28 20:03:19,561 - uvicorn.error - INFO - Finished server process [31320]
+2025-11-28 20:03:20,639 - uvicorn.error - INFO - Started server process [23172]
+2025-11-28 20:03:20,639 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-28 20:03:20,639 - backend.app - INFO - 🚀 Starting application...
+2025-11-28 20:03:20,640 - backend.app - INFO - 🔌 Initializing database...
+2025-11-28 20:03:20,770 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-28 20:03:20,771 - backend.app - INFO - ✅ Application startup completed in 0.13 seconds
+2025-11-28 20:03:20,771 - uvicorn.error - INFO - Application startup complete.
+2025-11-28 20:04:02,719 - backend.app - INFO - → req_1764340442719574600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:04:02,794 - backend.app - INFO - ← req_1764340442719574600 POST /api/v1/rooms/rooms 200 in 74.25ms
+2025-11-28 20:04:02,828 - backend.app - INFO - → req_1764340442828629300 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:04:02,838 - backend.app - WARNING - HTTP 400: Room 15e11ac5-f8b0-453b-b8b2-399932248043 already exists
+2025-11-28 20:04:02,839 - backend.app - INFO - ← req_1764340442828629300 POST /api/v1/rooms/rooms 400 in 6.80ms
+2025-11-28 20:04:02,845 - backend.app - INFO - → req_1764340442845811100 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:04:02,853 - backend.app - WARNING - HTTP 400: Room 15e11ac5-f8b0-453b-b8b2-399932248043 already exists
+2025-11-28 20:04:02,854 - backend.app - INFO - ← req_1764340442845811100 POST /api/v1/rooms/rooms 400 in 5.25ms
+2025-11-28 20:04:03,137 - uvicorn.error - INFO - 127.0.0.1:63140 - "WebSocket /ws/15e11ac5-f8b0-453b-b8b2-399932248043" [accepted]
+2025-11-28 20:04:03,138 - backend.ws_manager.manager - INFO - New connection in room 15e11ac5-f8b0-453b-b8b2-399932248043, total: 1
+2025-11-28 20:04:03,162 - uvicorn.error - INFO - connection open
+2025-11-28 20:04:03,189 - backend.ws_manager.manager - INFO - Disconnected from room 15e11ac5-f8b0-453b-b8b2-399932248043, remaining: 0
+2025-11-28 20:04:03,202 - backend.app - INFO - Client disconnected from room 15e11ac5-f8b0-453b-b8b2-399932248043
+2025-11-28 20:04:03,202 - uvicorn.error - ERROR - Exception in ASGI application
+Traceback (most recent call last):
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 244, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\base.py", line 101, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\base.py", line 101, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\gzip.py", line 22, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\starlette\routing.py", line 93, in app
+    await func(session)
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\fastapi\routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "D:\Projects\tredence-assignment\backend\app.py", line 176, in websocket_endpoint
+    current_code = get_room_code(room_id)
+  File "D:\Projects\tredence-assignment\backend\database.py", line 129, in get_room_code
+    from .models import Room
+  File "D:\Projects\tredence-assignment\backend\models.py", line 46, in <module>
+    class Room(TimestampMixin, Base):
+    ...<36 lines>...
+            }
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\decl_api.py", line 196, in __init__
+    _as_declarative(reg, cls, dict_)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 244, in _as_declarative
+    return _MapperConfig.setup_mapping(registry, cls, dict_, None, {})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 325, in setup_mapping
+    return _ClassScanMapperConfig(
+        registry, cls_, dict_, table, mapper_kw
+    )
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 578, in __init__
+    self._setup_inheriting_columns(mapper_kw)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\Projects\tredence-assignment\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 1836, in _setup_inheriting_columns
+    raise exc.InvalidRequestError(
+    ...<3 lines>...
+    )
+sqlalchemy.exc.InvalidRequestError: Class <class 'backend.models.Room'> does not have a __table__ or __tablename__ specified and does not inherit from an existing table-mapped class.
+2025-11-28 20:04:03,223 - uvicorn.error - INFO - connection closed
+2025-11-28 20:04:39,938 - uvicorn.error - INFO - Shutting down
+2025-11-28 20:04:40,116 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-28 20:04:40,117 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-28 20:04:40,141 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-28 20:04:40,148 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-28 20:04:40,150 - uvicorn.error - INFO - Finished server process [23172]
+2025-11-28 20:04:54,939 - uvicorn.error - INFO - Started server process [29364]
+2025-11-28 20:04:54,939 - uvicorn.error - INFO - Waiting for application startup.
+2025-11-28 20:04:54,940 - backend.app - INFO - 🚀 Starting application...
+2025-11-28 20:04:54,940 - backend.app - INFO - 🔌 Initializing database...
+2025-11-28 20:04:55,255 - backend.app - INFO - 🔌 Starting WebSocket manager...
+2025-11-28 20:04:55,256 - backend.app - INFO - ✅ Application startup completed in 0.32 seconds
+2025-11-28 20:04:55,256 - uvicorn.error - INFO - Application startup complete.
+2025-11-28 20:05:19,581 - backend.app - INFO - → req_1764340519581044600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:05:19,648 - backend.app - INFO - ← req_1764340519581044600 POST /api/v1/rooms/rooms 200 in 66.00ms
+2025-11-28 20:05:19,698 - backend.app - INFO - → req_1764340519698162600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:05:19,746 - backend.app - WARNING - HTTP 400: Room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf already exists
+2025-11-28 20:05:19,753 - backend.app - INFO - ← req_1764340519698162600 POST /api/v1/rooms/rooms 400 in 45.98ms
+2025-11-28 20:05:19,764 - backend.app - INFO - → req_1764340519764480400 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:05:19,771 - backend.app - WARNING - HTTP 400: Room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf already exists
+2025-11-28 20:05:19,780 - backend.app - INFO - ← req_1764340519764480400 POST /api/v1/rooms/rooms 400 in 14.71ms
+2025-11-28 20:05:19,996 - uvicorn.error - INFO - 127.0.0.1:51267 - "WebSocket /ws/1ff863b5-fc0e-4b7c-bd0c-614aec89afbf" [accepted]
+2025-11-28 20:05:19,997 - backend.ws_manager.manager - INFO - New connection in room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf, total: 1
+2025-11-28 20:05:20,000 - uvicorn.error - INFO - connection open
+2025-11-28 20:05:20,002 - backend.app - INFO - Client connected to room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf
+2025-11-28 20:06:00,018 - backend.ws_manager.manager - WARNING - No pong received in 30s, disconnecting
+2025-11-28 20:06:00,022 - backend.ws_manager.manager - INFO - Disconnected from room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf, remaining: 0
+2025-11-28 20:06:00,024 - backend.app - INFO - Client disconnected from room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf
+2025-11-28 20:06:00,039 - backend.app - INFO - Client disconnected from room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf
+2025-11-28 20:06:00,039 - uvicorn.error - INFO - connection closed
+2025-11-28 20:07:44,433 - backend.app - INFO - → req_1764340664433014900 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:07:44,437 - backend.app - INFO - → req_1764340664437502600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:07:44,439 - uvicorn.error - INFO - 127.0.0.1:56635 - "WebSocket /ws/1ff863b5-fc0e-4b7c-bd0c-614aec89afbf" [accepted]
+2025-11-28 20:07:44,439 - backend.ws_manager.manager - INFO - New connection in room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf, total: 1
+2025-11-28 20:07:44,447 - uvicorn.error - INFO - connection open
+2025-11-28 20:07:44,479 - backend.app - INFO - Client connected to room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf
+2025-11-28 20:07:44,499 - backend.app - WARNING - HTTP 400: Room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf already exists
+2025-11-28 20:07:44,500 - backend.app - WARNING - HTTP 400: Room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf already exists
+2025-11-28 20:07:44,502 - backend.app - INFO - ← req_1764340664433014900 POST /api/v1/rooms/rooms 400 in 67.83ms
+2025-11-28 20:07:44,504 - backend.app - INFO - ← req_1764340664437502600 POST /api/v1/rooms/rooms 400 in 66.71ms
+2025-11-28 20:07:59,768 - backend.app - INFO - Client disconnected from room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf
+2025-11-28 20:07:59,778 - uvicorn.error - INFO - connection closed
+2025-11-28 20:07:59,779 - backend.ws_manager.manager - INFO - Disconnected from room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf, remaining: 0
+2025-11-28 20:07:59,779 - backend.ws_manager.manager - ERROR - Error during WebSocket disconnect: <starlette.websockets.WebSocket object at 0x0000024C94CE22C0>
+2025-11-28 20:07:59,780 - backend.app - INFO - Client disconnected from room 1ff863b5-fc0e-4b7c-bd0c-614aec89afbf
+2025-11-28 20:08:09,752 - backend.app - INFO - → req_1764340689752236000 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:08:09,794 - backend.app - INFO - ← req_1764340689752236000 POST /api/v1/rooms/rooms 200 in 34.46ms
+2025-11-28 20:08:09,814 - backend.app - INFO - → req_1764340689814480400 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:08:09,863 - backend.app - WARNING - HTTP 400: Room 2cf27f7a-98e7-44e7-9940-59ebc16706d9 already exists
+2025-11-28 20:08:09,863 - backend.app - INFO - ← req_1764340689814480400 POST /api/v1/rooms/rooms 400 in 11.70ms
+2025-11-28 20:08:09,865 - backend.app - INFO - → req_1764340689865385300 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:08:09,868 - backend.app - WARNING - HTTP 400: Room 2cf27f7a-98e7-44e7-9940-59ebc16706d9 already exists
+2025-11-28 20:08:09,870 - backend.app - INFO - ← req_1764340689865385300 POST /api/v1/rooms/rooms 400 in 4.20ms
+2025-11-28 20:08:10,124 - uvicorn.error - INFO - 127.0.0.1:49666 - "WebSocket /ws/2cf27f7a-98e7-44e7-9940-59ebc16706d9" [accepted]
+2025-11-28 20:08:10,125 - backend.ws_manager.manager - INFO - New connection in room 2cf27f7a-98e7-44e7-9940-59ebc16706d9, total: 1
+2025-11-28 20:08:10,127 - uvicorn.error - INFO - connection open
+2025-11-28 20:08:10,129 - backend.app - INFO - Client connected to room 2cf27f7a-98e7-44e7-9940-59ebc16706d9
+2025-11-28 20:08:39,012 - backend.app - INFO - Client disconnected from room 2cf27f7a-98e7-44e7-9940-59ebc16706d9
+2025-11-28 20:08:39,027 - uvicorn.error - INFO - connection closed
+2025-11-28 20:08:39,032 - backend.ws_manager.manager - INFO - Disconnected from room 2cf27f7a-98e7-44e7-9940-59ebc16706d9, remaining: 0
+2025-11-28 20:08:39,034 - backend.ws_manager.manager - ERROR - Error during WebSocket disconnect: <starlette.websockets.WebSocket object at 0x0000024C94CA2B10>
+2025-11-28 20:08:39,035 - backend.app - INFO - Client disconnected from room 2cf27f7a-98e7-44e7-9940-59ebc16706d9
+2025-11-28 20:12:19,205 - backend.app - INFO - → req_1764340939205881000 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:19,315 - backend.app - INFO - ← req_1764340939205881000 POST /api/v1/rooms/rooms 200 in 109.09ms
+2025-11-28 20:12:19,339 - backend.app - INFO - → req_1764340939339609100 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:19,349 - backend.app - WARNING - HTTP 400: Room 67607502-9d3a-43d0-8c2e-06157e54ad49 already exists
+2025-11-28 20:12:19,350 - backend.app - INFO - ← req_1764340939339609100 POST /api/v1/rooms/rooms 400 in 4.88ms
+2025-11-28 20:12:19,352 - backend.app - INFO - → req_1764340939352229100 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:19,354 - backend.app - WARNING - HTTP 400: Room 67607502-9d3a-43d0-8c2e-06157e54ad49 already exists
+2025-11-28 20:12:19,354 - backend.app - INFO - ← req_1764340939352229100 POST /api/v1/rooms/rooms 400 in 2.09ms
+2025-11-28 20:12:19,649 - uvicorn.error - INFO - 127.0.0.1:61243 - "WebSocket /ws/67607502-9d3a-43d0-8c2e-06157e54ad49" [accepted]
+2025-11-28 20:12:19,649 - backend.ws_manager.manager - INFO - New connection in room 67607502-9d3a-43d0-8c2e-06157e54ad49, total: 1
+2025-11-28 20:12:19,652 - uvicorn.error - INFO - connection open
+2025-11-28 20:12:19,653 - backend.app - INFO - Client connected to room 67607502-9d3a-43d0-8c2e-06157e54ad49
+2025-11-28 20:12:34,798 - backend.app - INFO - → req_1764340954797942800 OPTIONS http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:34,801 - backend.app - INFO - → req_1764340954801613300 OPTIONS http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:34,802 - uvicorn.error - INFO - 127.0.0.1:64020 - "WebSocket /ws/Room%3A%2067607502-9d3a-43d0-8c2e-06157e54ad49" [accepted]
+2025-11-28 20:12:34,803 - backend.ws_manager.manager - INFO - New connection in room Room: 67607502-9d3a-43d0-8c2e-06157e54ad49, total: 1
+2025-11-28 20:12:34,805 - uvicorn.error - INFO - connection open
+2025-11-28 20:12:34,807 - backend.app - INFO - Client connected to room Room: 67607502-9d3a-43d0-8c2e-06157e54ad49
+2025-11-28 20:12:34,808 - backend.app - INFO - ← req_1764340954797942800 OPTIONS /api/v1/rooms/rooms 200 in 8.75ms
+2025-11-28 20:12:34,811 - backend.app - INFO - ← req_1764340954801613300 OPTIONS /api/v1/rooms/rooms 200 in 9.22ms
+2025-11-28 20:12:34,816 - backend.app - INFO - → req_1764340954816495600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:34,820 - backend.app - INFO - → req_1764340954820200800 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:12:34,877 - backend.app - INFO - ← req_1764340954816495600 POST /api/v1/rooms/rooms 200 in 58.37ms
+2025-11-28 20:12:34,887 - backend.app - WARNING - HTTP 500: Failed to create room: (sqlite3.IntegrityError) UNIQUE constraint failed: rooms.id
+[SQL: INSERT INTO rooms (id, code, updated_at) VALUES (?, ?, ?)]
+[parameters: ('Room: 67607502-9d3a-43d0-8c2e-06157e54ad49', '', '2025-11-28 14:42:34.865212')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-11-28 20:12:34,889 - backend.app - INFO - ← req_1764340954820200800 POST /api/v1/rooms/rooms 500 in 68.42ms
+2025-11-28 20:12:59,667 - backend.ws_manager.manager - WARNING - No pong received in 30s, disconnecting
+2025-11-28 20:12:59,670 - backend.ws_manager.manager - INFO - Disconnected from room 67607502-9d3a-43d0-8c2e-06157e54ad49, remaining: 0
+2025-11-28 20:12:59,674 - backend.app - INFO - Client disconnected from room 67607502-9d3a-43d0-8c2e-06157e54ad49
+2025-11-28 20:12:59,689 - backend.app - INFO - Client disconnected from room 67607502-9d3a-43d0-8c2e-06157e54ad49
+2025-11-28 20:12:59,694 - uvicorn.error - INFO - connection closed
+2025-11-28 20:13:14,826 - backend.ws_manager.manager - WARNING - No pong received in 30s, disconnecting
+2025-11-28 20:13:14,827 - backend.ws_manager.manager - INFO - Disconnected from room Room: 67607502-9d3a-43d0-8c2e-06157e54ad49, remaining: 0
+2025-11-28 20:13:14,829 - backend.app - INFO - Client disconnected from room Room: 67607502-9d3a-43d0-8c2e-06157e54ad49
+2025-11-28 20:13:14,829 - backend.app - INFO - Client disconnected from room Room: 67607502-9d3a-43d0-8c2e-06157e54ad49
+2025-11-28 20:13:14,832 - uvicorn.error - INFO - connection closed
+2025-11-28 20:18:35,827 - backend.app - INFO - → req_1764341315826817900 OPTIONS http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:18:35,828 - backend.app - INFO - ← req_1764341315826817900 OPTIONS /api/v1/rooms/rooms 200 in 1.17ms
+2025-11-28 20:18:35,836 - backend.app - INFO - → req_1764341315836425900 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:18:35,890 - backend.app - INFO - ← req_1764341315836425900 POST /api/v1/rooms/rooms 200 in 53.26ms
+2025-11-28 20:18:35,913 - backend.app - INFO - → req_1764341315913426500 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:18:35,921 - backend.app - WARNING - HTTP 400: Room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529 already exists
+2025-11-28 20:18:35,922 - backend.app - INFO - ← req_1764341315913426500 POST /api/v1/rooms/rooms 400 in 4.07ms
+2025-11-28 20:18:35,927 - backend.app - INFO - → req_1764341315927578300 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:18:35,948 - backend.app - WARNING - HTTP 400: Room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529 already exists
+2025-11-28 20:18:35,949 - backend.app - INFO - ← req_1764341315927578300 POST /api/v1/rooms/rooms 400 in 4.19ms
+2025-11-28 20:18:36,224 - uvicorn.error - INFO - 127.0.0.1:58361 - "WebSocket /ws/8ef2a3a2-9404-45c8-a0f3-ad9404aad529" [accepted]
+2025-11-28 20:18:36,225 - backend.ws_manager.manager - INFO - New connection in room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, total: 1
+2025-11-28 20:18:36,227 - uvicorn.error - INFO - connection open
+2025-11-28 20:18:36,228 - backend.app - INFO - Client connected to room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:18:50,221 - backend.app - INFO - → req_1764341330221276600 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:18:50,222 - backend.app - INFO - → req_1764341330222736000 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:18:50,224 - uvicorn.error - INFO - 127.0.0.1:60944 - "WebSocket /ws/8ef2a3a2-9404-45c8-a0f3-ad9404aad529" [accepted]
+2025-11-28 20:18:50,225 - backend.ws_manager.manager - INFO - New connection in room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, total: 2
+2025-11-28 20:18:50,227 - uvicorn.error - INFO - connection open
+2025-11-28 20:18:50,228 - backend.app - INFO - Client connected to room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:18:50,232 - backend.app - WARNING - HTTP 400: Room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529 already exists
+2025-11-28 20:18:50,233 - backend.app - INFO - ← req_1764341330221276600 POST /api/v1/rooms/rooms 400 in 11.23ms
+2025-11-28 20:18:50,235 - backend.app - WARNING - HTTP 400: Room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529 already exists
+2025-11-28 20:18:50,261 - backend.app - INFO - ← req_1764341330222736000 POST /api/v1/rooms/rooms 400 in 36.91ms
+2025-11-28 20:19:02,362 - backend.app - INFO - Client disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:02,371 - uvicorn.error - INFO - connection closed
+2025-11-28 20:19:02,371 - backend.ws_manager.manager - INFO - Disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, remaining: 1
+2025-11-28 20:19:02,372 - backend.ws_manager.manager - ERROR - Error during WebSocket disconnect: <starlette.websockets.WebSocket object at 0x0000024C94D3DE10>
+2025-11-28 20:19:02,372 - backend.app - INFO - Client disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:06,106 - backend.app - INFO - → req_1764341346106021500 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:19:06,130 - backend.app - WARNING - HTTP 400: Room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529 already exists
+2025-11-28 20:19:06,131 - backend.app - INFO - ← req_1764341346106021500 POST /api/v1/rooms/rooms 400 in 6.51ms
+2025-11-28 20:19:06,136 - backend.app - INFO - → req_1764341346136399900 POST http://localhost:8000/api/v1/rooms/rooms from 127.0.0.1
+2025-11-28 20:19:06,140 - backend.app - WARNING - HTTP 400: Room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529 already exists
+2025-11-28 20:19:06,141 - backend.app - INFO - ← req_1764341346136399900 POST /api/v1/rooms/rooms 400 in 4.68ms
+2025-11-28 20:19:06,420 - uvicorn.error - INFO - 127.0.0.1:54979 - "WebSocket /ws/8ef2a3a2-9404-45c8-a0f3-ad9404aad529" [accepted]
+2025-11-28 20:19:06,421 - backend.ws_manager.manager - INFO - New connection in room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, total: 2
+2025-11-28 20:19:06,426 - uvicorn.error - INFO - connection open
+2025-11-28 20:19:06,427 - backend.app - INFO - Client connected to room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:16,245 - backend.ws_manager.manager - WARNING - No pong received in 30s, disconnecting
+2025-11-28 20:19:16,247 - backend.ws_manager.manager - INFO - Disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, remaining: 1
+2025-11-28 20:19:16,251 - backend.app - INFO - Client disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:16,252 - backend.ws_manager.manager - INFO - Disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, remaining: 1
+2025-11-28 20:19:16,253 - backend.app - INFO - Client disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:16,253 - uvicorn.error - INFO - connection closed
+2025-11-28 20:19:46,444 - backend.ws_manager.manager - WARNING - No pong received in 30s, disconnecting
+2025-11-28 20:19:46,447 - backend.ws_manager.manager - INFO - Disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529, remaining: 0
+2025-11-28 20:19:46,452 - backend.app - INFO - Client disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:46,457 - backend.app - INFO - Client disconnected from room 8ef2a3a2-9404-45c8-a0f3-ad9404aad529
+2025-11-28 20:19:46,457 - uvicorn.error - INFO - connection closed
+2025-11-28 20:21:29,276 - uvicorn.error - INFO - Shutting down
+2025-11-28 20:21:29,384 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-11-28 20:21:29,387 - backend.app - INFO - 🛑 Shutting down application...
+2025-11-28 20:21:29,387 - backend.app - INFO - 👋 Application shutdown completed in 0.00 seconds
+2025-11-28 20:21:29,388 - uvicorn.error - INFO - Application shutdown complete.
+2025-11-28 20:21:29,389 - uvicorn.error - INFO - Finished server process [29364]
